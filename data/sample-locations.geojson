@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.674,
+          23.026
+        ]
+      },
+      "properties": {
+        "point": "A",
+        "site": "Odhav, Sardar Patel Ring Road",
+        "surface_temperature_c": 49,
+        "ndvi": 0.205,
+        "acquisition_date": "2025-05-03",
+        "landsat_product_id": "LC08_L2SP_149044_20250503_20250512_02_T1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.688,
+          23.012
+        ]
+      },
+      "properties": {
+        "point": "B",
+        "site": "Greener patch near Singarva",
+        "surface_temperature_c": 42,
+        "ndvi": 0.647,
+        "acquisition_date": "2025-05-03",
+        "landsat_product_id": "LC08_L2SP_149044_20250503_20250512_02_T1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.556,
+          23.013
+        ]
+      },
+      "properties": {
+        "point": "C",
+        "site": "Paldi, near Parshwa Nagar Society Lane",
+        "surface_temperature_c": 43,
+        "ndvi": 0.182,
+        "acquisition_date": "2025-05-03",
+        "landsat_product_id": "LC08_L2SP_149044_20250503_20250512_02_T1"
+      }
+    }
+  ]
+}
